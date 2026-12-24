@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "dockerfile-generator-ai-mcp"
-version = "1.0.13"
+version = "1.0.14"
 readme = "README.md"
 description = "MCP server for dockerfile generator ai. Features generate dockerfile, generate compose, optimize image. From MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,8 +25,8 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
-dockerfile-generator-ai-mcp = "server:main"
-dockerfile_generator_ai_mcp = "server:main"
+dockerfile-generator-ai-mcp = "dockerfile_generator_ai_mcp.server:main"
+dockerfile_generator_ai_mcp = "dockerfile_generator_ai_mcp.server:main"
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,3 +46,6 @@ warn_return_any = true
 warn_unused_Configs = true
 disallow_untyped_defs = true
 
+
+[tool.setuptools]
+packages = ["dockerfile_generator_ai_mcp"]
